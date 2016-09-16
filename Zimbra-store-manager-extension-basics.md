@@ -1,9 +1,11 @@
 ## Zimbra installation hints
 
 It's not uncommon to find that Zimbra's MTA (mail transfer agent) server does not start, most likely due to another smtp server running on the machine. If this happens, you will see the following output lines when you start or restart zimbra.
+
         Starting mta...Failed.
     Starting saslauthd...done.
     postfix failed to start
+
 The only fix is to stop the other server, as you can't change Zimbra's primary smtp port. To do that:
 
 1. Find the process information using that port with the command below, which should return a line ending in something like `108600/master`. The first string, `108600`, is the process id, and the second string, `master`, is the short name of the command.
@@ -50,3 +52,21 @@ These will produce something like the following output.
         Stopping ldap...Done.
     Host centosvm.corp.emc.com
         Starting ldap...Done.
+        Starting zmconfigd...Done.
+        Starting dnscache...Done.
+        Starting logger...Done.
+        Starting mailbox...Done.
+        Starting memcached...Done.
+        Starting proxy...Done.
+        Starting amavis...Done.
+        Starting antispam...Done.
+        Starting antivirus...Done.
+        Starting opendkim...Done.
+        Starting snmp...Done.
+        Starting spell...Done.
+        Starting mta...Done.
+        Starting stats...Done.
+        Starting service webapp...Done.
+        Starting zimbra webapp...Done.
+        Starting zimbraAdmin webapp...Done.
+        Starting zimlet webapp...Done.
