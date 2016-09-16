@@ -24,7 +24,7 @@ The only fix is to stop the other server, as you can't change Zimbra's primary s
     * `su - zimbra`
     * `/opt/zimbra/bin/xmcontrol restart`
 
-These will produce something like the following output.
+The second command should produce something like the following output.
 
     Host centosvm.corp.emc.com
         Stopping vmware-ha...skipped.
