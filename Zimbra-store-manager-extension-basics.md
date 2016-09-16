@@ -23,29 +23,29 @@ This will return something like the line below.
 
 This will produce something like the following output.
 
-`Host centosvm.corp.emc.com`
-	`Stopping vmware-ha...skipped.`
-		`/opt/zimbra/bin/zmhactl missing or not executable.`
-	`Stopping zmconfigd...Done.`
-	`Stopping zimlet webapp...Done.`
-	`Stopping zimbraAdmin webapp...Done.`
-	`Stopping zimbra webapp...Done.`
-	`Stopping service webapp...Done.`
-	`Stopping stats...Done.`
-	`Stopping mta...Done.`
-	`Stopping spell...Done.`
-	`Stopping snmp...Done.`
-	`Stopping cbpolicyd...Done.`
-	`Stopping archiving...Done.`
-	`Stopping opendkim...Done.`
-	`Stopping amavis...Done.`
-	`Stopping antivirus...Done.`
-	`Stopping antispam...Done.`
-	`Stopping proxy...Done.`
-	`Stopping memcached...Done.`
-	`Stopping mailbox...Done.`
-	`Stopping logger...Done.`
-	`Stopping dnscache...Done.`
-	`Stopping ldap...Done.`
-`Host centosvm.corp.emc.com`
-	`Starting ldap...Done.`
+    Host centosvm.corp.emc.com
+        Stopping vmware-ha...skipped.
+        /opt/zimbra/bin/zmhactl missing or not executable.
+        Stopping zmconfigd...Done.
+        Stopping zimlet webapp...Done.
+        Stopping zimbraAdmin webapp...Done.
+        Stopping zimbra webapp...Done.
+        Stopping service webapp...Done.
+        Stopping stats...Done.
+        Stopping mta...Done.
+        Stopping spell...Done.
+        Stopping snmp...Done.
+        Stopping cbpolicyd...Done.
+        Stopping archiving...Done.
+        Stopping opendkim...Done.
+        Stopping amavis...Done.
+        Stopping antivirus...Done.
+        Stopping antispam...Done.
+        Stopping proxy...Done.
+        Stopping memcached...Done.
+	Stopping mailbox...Done.
+        Stopping logger...Done.
+        Stopping dnscache...Done.
+        Stopping ldap...Done.
+    Host centosvm.corp.emc.com
+        Starting ldap...Done.
