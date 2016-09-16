@@ -4,19 +4,19 @@ It's not uncommon to find that Zimbra's MTA (mail transfer agent) server does no
 
 1. Find the process information using that port with the command below, which should return a line ending in something like `108600/master`. The first string, `108600`, is the process id, and the second string, `master`, is the short name of the command.
 
-      * netstat -anp | grep :25
+      * `netstat -anp | grep :25`
 
 2. Find the detailed command information using the command  `ps -f -q 108600`. This will return something like the lines below.
 
-   *   UID         PID   PPID  C STIME TTY          TIME CMD
-   *   root     100860      1  0 08:34 ?        00:00:00 /opt/zimbra/postfix/libexec/master -w
+   *   `UID         PID   PPID  C STIME TTY          TIME CMD`
+   *   `root     100860      1  0 08:34 ?        00:00:00 /opt/zimbra/postfix/libexec/master -w`
 
 3. Stop the service. In this case, as root, run `service postfix stop`.
 
 3. Restart the server using the commands below.
 
-    * su - zimbra
-    * /opt/zimbra/bin/xmcontrol restart
+    * `su - zimbra`
+    * `/opt/zimbra/bin/xmcontrol restart`
 
 These will produce something like the following output.
 
