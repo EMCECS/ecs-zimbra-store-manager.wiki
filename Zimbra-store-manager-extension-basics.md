@@ -25,7 +25,7 @@ This will produce something like the following output.
 
     Host centosvm.corp.emc.com
         Stopping vmware-ha...skipped.
-        /opt/zimbra/bin/zmhactl missing or not executable.
+            /opt/zimbra/bin/zmhactl missing or not executable.
         Stopping zmconfigd...Done.
         Stopping zimlet webapp...Done.
         Stopping zimbraAdmin webapp...Done.
@@ -43,7 +43,7 @@ This will produce something like the following output.
         Stopping antispam...Done.
         Stopping proxy...Done.
         Stopping memcached...Done.
-	Stopping mailbox...Done.
+        Stopping mailbox...Done.
         Stopping logger...Done.
         Stopping dnscache...Done.
         Stopping ldap...Done.
