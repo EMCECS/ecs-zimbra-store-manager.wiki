@@ -22,7 +22,7 @@ The only fix is to stop the other server, as you can't change Zimbra's primary s
 3. Restart the server using the commands below.
 
     * `su - zimbra`
-    * `/opt/zimbra/bin/xmcontrol restart`
+    * `/opt/zimbra/bin/zmcontrol restart`
 
 The second command should produce something like the following output.
 
