@@ -1,8 +1,8 @@
 Welcome to the ecs-zimbra-store-manager wiki!
 
-## Configuring the plugin
+## Plugin configuration parameters.
 
-You configure the zimbra store manager plugin by modifying `ecs.properties` in your zimbra plugin. Here are the configuration lines for the plugin.
+You configure the zimbra store manager plugin by modifying `ecs.properties` in your zimbra plugin, following instructions in https://github.com/EMCECS/ecs-zimbra-store-manager. Here are the configuration lines for the plugin.
 
     ## Unique name of the Zimbra store, Used to prevent name clashes while creating buckets.
     ## You may wish to use the unique name of the Zimbra server where this extension is installed.
