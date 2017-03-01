@@ -9,6 +9,8 @@ You configure the zimbra store manager plugin by modifying `ecs.properties` in y
     zimbra.store_name=store1
     ## Scheme for mailbox storage locations. Possible values are Bucket or Prefix
     zimbra.mailbox_locator_scheme=Prefix
+    ## Number of delete threads to use (to make deletions faster)
+    zimbra.number_of_delete_threads=25
     # ECS Config URI - specify all client properties at once
     ecs.s3_config_uri
     ## Legacy parameter properties
